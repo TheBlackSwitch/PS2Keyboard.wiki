@@ -1,6 +1,6 @@
 # Contents
 
-1. [brief introduction](unknown yet)
+1. [brief introduction](brief introduction)
 2. [how to use](unknown yet)
 2. [Code refrence manual](unknown yet)
 
