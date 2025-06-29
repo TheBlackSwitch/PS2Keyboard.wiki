@@ -53,9 +53,9 @@ This is the main way we interract with the keyboard by calling methods (EG: ``ke
   * ``key.is_pressed``(bool) this is true when the key is pressed. A keyboard sends 2 different events. When a key is pressed and when it's released so we can use this variable to differenciate those events
 - Lastly but surely, we have ``Serial.println(key.scancode);`` This just prints the scancode of the key_press we received to the serial monitor
 
-# Code refrence
+# 3. Code refrence
 
-## begin
+## begin()
 
 ```C++
 void PS2Keyboard::begin(int clock_pin, int data_pin);
@@ -67,7 +67,7 @@ void PS2Keyboard::begin(int clock_pin, int data_pin);
   2. ``int data_pin`` the pin to which your data (D- of the usb) is connected to.
 - **Returns**: ``void``
 
-## has_data
+## has_data()
 
 ```C++
 bool PS2Keyboard::has_data(void);
@@ -77,7 +77,7 @@ bool PS2Keyboard::has_data(void);
 - **Arguments:** none
 - **Returns**: ``boolean`` Whenever there is any data to be read.
 
-## read_data
+## read_data()
 
 ```C++
 key_event PS2Keyboard::read_data(void);
@@ -94,7 +94,7 @@ struct key_event {
 };
 ```
 
-## key_to_char_azerty
+## key_to_char_azerty()
 
 ```C++
 char PS2Keyboard::key_to_char_azerty(key_event data, bool shift);
@@ -106,7 +106,7 @@ char PS2Keyboard::key_to_char_azerty(key_event data, bool shift);
   2. ``shift`` whenever shift is currently pressed so we can change the output char 
 - **Returns**: ``char`` the key in char form
 
-## key_to_char_querty
+## key_to_char_querty()
 
 ```C++
 char PS2Keyboard::key_to_char_querty(key_event data, bool shift);
