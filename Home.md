@@ -32,7 +32,7 @@ void setup() {
 
 void loop() {
   if(keyboard.has_data()) {
-    key_pressed key = keyboard.read_data();
+    key_event key = keyboard.read_data();
     
     Serial.println(key.scancode);
   }
