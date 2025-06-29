@@ -53,4 +53,75 @@ This is the main way we interract with the keyboard by calling methods (EG: ``ke
   * ``key.is_pressed``(bool) this is true when the key is pressed. A keyboard sends 2 different events. When a key is pressed and when it's released so we can use this variable to differenciate those events
 - Lastly but surely, we have ``Serial.println(key.scancode);`` This just prints the scancode of the key_press we received to the serial monitor
 
+# Code refrence
+
+## begin
+
+```C++
+void PS2Keyboard::begin(int clock_pin, int data_pin);
+```
+
+- **Description:** Initializes the keyboard with clock_pin and data_pin.
+- **Arguments:**
+  1. ``int clock_pin`` the pin to which your clock (D+ of the usb) is connected to. This must be an interrupt
+  2. ``int data_pin`` the pin to which your data (D- of the usb) is connected to.
+- **Returns**: ``void``
+
+## has_data
+
+```C++
+bool PS2Keyboard::has_data(void);
+```
+
+- **Description:** Returns true when there is valid data in the internal buffer ready to be read.
+- **Arguments:** none
+- **Returns**: ``boolean`` Whenever there is any data to be read.
+
+## read_data
+
+```C++
+key_event PS2Keyboard::read_data(void);
+```
+
+- **Description:** Read the oldest data from the internal buffer and remove it from the buffer
+- **Arguments:** none
+- **Returns**: ``key_event`` custom data struct 
+```C++
+struct key_event {
+  int scancode; //the unique code for this key
+  int is_extended; //true for special keys like _up_arrow_ or _delete_ because their scancodes may overlap with the normal keys
+  int is_pressed; //Whenever the key is pressed (true) or released (false)
+};
+```
+
+## key_to_char_azerty
+
+```C++
+char PS2Keyboard::key_to_char_azerty(key_event data, bool shift);
+```
+
+- **Description:** Converts key data into a charracter according to the azerty (FR) layout
+- **Arguments:**
+  1. ``key_event data`` the key data of the key you have read.
+  2. ``shift`` whenever shift is currently pressed so we can change the output char 
+- **Returns**: ``char`` the key in char form
+
+## key_to_char_querty
+
+```C++
+char PS2Keyboard::key_to_char_querty(key_event data, bool shift);
+```
+
+- **Description:** Converts key data into a charracter according to the querty (US) layout
+- **Arguments:**
+  1. ``key_event data`` the key data of the key you have read.
+  2. ``shift`` whenever shift is currently pressed so we can change the output char 
+- **Returns**: ``char`` the key in char form
+
+
+
+
+
+
+
 
