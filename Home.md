@@ -2,7 +2,8 @@
 
 1. [brief introduction](https://github.com/TheBlackSwitch/PS2Keyboard/wiki#welcome-to-the-ps2keyboard-wiki)
 2. [how to use](https://github.com/TheBlackSwitch/PS2Keyboard/wiki/Home/_edit#how-to-use)
-2. [Code refrence manual](https://github.com/TheBlackSwitch/PS2Keyboard/wiki/Home/_edit#3-code-refrence)
+3. [Code refrence manual](https://github.com/TheBlackSwitch/PS2Keyboard/wiki/Home/_edit#3-code-refrence)
+4. [Defines]()
 
 
 # 1. Welcome to the PS2Keyboard wiki! Breef Introduction
@@ -117,6 +118,48 @@ char PS2Keyboard::key_to_char_querty(key_event data, bool shift);
   1. ``key_event data`` the key data of the key you have read.
   2. ``shift`` whenever shift is currently pressed so we can change the output char 
 - **Returns**: ``char`` the key in char form
+
+# 4. Defines:
+This library also includes some defines to easily get the scancodes for special keys like ``KEY_DOWN_EXTENDED``
+
+### Not extended keys:
+- **KEY_TAB**
+- **KEY_BACKSPACE**
+- **KEY_ENTER**
+- **KEY_CAPSLOCK**
+- **KEY_LSHIFT**
+- **KEY_RSHIFT**
+- **KEY_ESC**
+- **KEY_NUMLOCK**
+- **KEY_SCROLLLOCK**
+- **KEY_PAUSE**
+
+### Extended keys
+- **KEY_RCTRL_EXTENDED**
+- **KEY_RALT_EXTENDED**
+- **KEY_LEFT_EXTENDED**
+- **KEY_RIGHT_EXTENDED**
+- **KEY_UP_EXTENDED**
+- **KEY_DOWN_EXTENDED**
+- **KEY_INSERT_EXTENDED**
+- **KEY_DELETE_EXTENDED**
+- **KEY_HOME_EXTENDED**
+- **KEY_END_EXTENDED**
+- **KEY_PAGE_UP_EXTENDED**
+- **KEY_PAGE_DOWN_EXTENDED**
+- **KEY_KP_ENTER_EXTENDED**
+- **KEY_KP_SLASH_EXTENDED**
+- **KEY_WINDOWS_L_EXTENDED**
+- **KEY_WINDOWS_R_EXTENDED**
+- **KEY_APPS_EXTENDED**
+- **KEY_PRINT_SCREEN_EXTENDED**
+- **KEY_BREAK_EXTENDED**
+
+- **KEY_MEDIA_PLAY**
+- **KEY_MEDIA_NEXT**
+- **KEY_MEDIA_PREV**
+- **KEY_MEDIA_VOLUP**
+- **KEY_MEDIA_VOLDOWN**
 
 
 
