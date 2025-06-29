@@ -2,7 +2,7 @@
 
 1. [brief introduction](https://github.com/TheBlackSwitch/PS2Keyboard/wiki#welcome-to-the-ps2keyboard-wiki)
 2. [how to use](https://github.com/TheBlackSwitch/PS2Keyboard/wiki/Home/_edit#how-to-use)
-2. [Code refrence manual](unknown yet)
+2. [Code refrence manual](https://github.com/TheBlackSwitch/PS2Keyboard/wiki/Home/_edit#3-code-refrence)
 
 
 # 1. Welcome to the PS2Keyboard wiki! Breef Introduction
